@@ -1,0 +1,87 @@
+/* Global Style */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #a95a5a, #a55d40);
+    color: white;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* Container */
+.container {
+    padding: 20px;
+}
+
+/* Title */
+h1 {
+    margin-bottom: 20px;
+}
+
+/* Robot Image */
+.robot-section img {
+    width: 280px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+/* Status */
+.status {
+    margin: 20px 0;
+    font-size: 18px;
+}
+
+/* Controls Layout */
+.controls {
+    display: grid;
+    grid-template-columns: repeat(3, 150px);
+    gap: 15px;
+    justify-content: center;
+}
+
+/* Buttons */
+button {
+    padding: 15px;
+    font-size: 15px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color:#b05d83;
+    color: #000;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color:#b05d83;
+    color: #fff;
+    transform: scale(1.05);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* Special Buttons */
+.open {
+    background-color: #b05d83;
+}
+
+.close {
+    background-color: #b05d83;
+}
+
+.stop {
+    background-color: #79b6dc;
+    grid-column: span 3;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .controls {
+        grid-template-columns: repeat(2, 120px);
+    }
+
+    .robot-section img {
+        width: 200px;
+    }
+}

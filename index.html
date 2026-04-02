@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Recycling Robot System</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1> Recycling Robot Control Panel</h1>
+
+        <!-- Robot Image -->
+        <div class="robot-section">
+            <img src="WhatsApp Image 2026-04-02 at 9.47.56 PM.jpeg" alt="Robot Arm">
+        </div>
+
+        <!-- Status -->
+        <div class="status">
+            <h3>Status:</h3>
+            <p id="statusText">Waiting for command...</p>
+        </div>
+
+        <!-- Controls -->
+        <div class="controls">
+
+            <button onclick="handleCommand('LEFT')">⬅️ Left</button>
+            <button onclick="handleCommand('RIGHT')">➡️ Right</button>
+            <button onclick="handleCommand('UP')">⬆️ Up</button>
+            <button onclick="handleCommand('DOWN')">⬇️ Down</button>
+
+            <button class="open" onclick="handleCommand('OPEN')">Open Gripper</button>
+            <button class="close" onclick="handleCommand('CLOSE')">Close Gripper</button>
+
+            <button class="stop" onclick="handleCommand('STOP')">Stop</button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
